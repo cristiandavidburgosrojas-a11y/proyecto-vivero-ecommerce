@@ -1,0 +1,17 @@
+# Logs
+*.log
+api/logs/*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Entorno  
+.env
+config.ini
+
+# Backup BD
+*.sql.bak
+
+# Archivos temporales
+*.tmp
